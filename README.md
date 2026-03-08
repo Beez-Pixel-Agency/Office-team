@@ -63,12 +63,12 @@ AgentieSEO_Office/
 ## 👥 Membri Echipă
 
 - **Lucian** (CEO) - PR · Networking · Investiții
-- **Cătălin** - Caller / Setter
-- **Saitama** - Caller / Setter  
-- **Beleaua** - CST · Call Settings
-- **Liviu** - Multimedia
-- **Vlad** - Custom Code · Restaurante · Apps
-- **Cosmin** - Web Dev + SEO (Part-Time)
+- **Cătălin** - Sales Manager
+- **Saitama** - Coder / Developer  
+- **Beleaua** - CST · Setter / closer
+- **Liviu** - Social Media/Video
+- **Vlad** - ( Part time ) Custom Code · Restaurante · Apps
+- **Cosmin** -( Part time ) Web Dev + SEO
 
 ---
 
